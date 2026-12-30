@@ -1,0 +1,15 @@
+{
+  "name": "A note for Guruprakash K",
+  "short_name": "Hello!",
+  "description": "Leave Guruprakash K a farewell note.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e4e3e0",
+  "theme_color": "#f3f5ec",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
